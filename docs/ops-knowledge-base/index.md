@@ -14,7 +14,6 @@ title: 运维知识库
 - [托管云](./managed-cloud/index.md)
 - [账户和安全](./account-security/index.md)
 - [售前支持](./presales-support/index.md)
-- [共享主机](./shared-hosting/index.md)
 - [域名](./domain/index.md)
 - [独服](./dedicated-server/index.md)
 - [裸机云](./baremetal/index.md)

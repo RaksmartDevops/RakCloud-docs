@@ -14,7 +14,6 @@ title: Operations Knowledge Base
 - [Managed Cloud](./managed-cloud/index.md)
 - [Account Security](./account-security/index.md)
 - [Pre-sales Support](./presales-support/index.md)
-- [Shared Hosting](./shared-hosting/index.md)
 - [Domain](./domain/index.md)
 - [Dedicated Server](./dedicated-server/index.md)
 - [Bare Metal Cloud](./baremetal/index.md)

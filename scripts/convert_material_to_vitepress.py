@@ -739,9 +739,6 @@ OPS_KB_CATEGORIES: list[dict] = [
         "技术支持 - 我的工单.md": "my-tickets",
         "账户管理 - 联系人.md": "contacts",
     }},
-    {"dir": "共享主机", "slug": "shared-hosting", "weight": 110, "docs": {
-        "如何购买共享主机.md": "how-to-purchase",
-    }},
     {"dir": "域名", "slug": "domain", "weight": 120, "docs": {
         "SSL购买认证指南.md": "ssl-purchase-verification-guide",
         "DNS 解析管理.md": "dns-management",
@@ -942,7 +939,6 @@ OPS_KB_EN_CATEGORIES: list[tuple[str, str, list[tuple[str, str]]]] = [
     ("Managed Cloud", "managed-cloud", []),
     ("Account Security", "account-security", []),
     ("Pre-sales Support", "presales-support", []),
-    ("Shared Hosting", "shared-hosting", []),
     ("Domain", "domain", []),
     ("Dedicated Server", "dedicated-server", []),
     ("Bare Metal Cloud", "baremetal", []),
